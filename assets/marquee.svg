@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img">
+<clipPath id="m"><rect width="1200" height="76" rx="20"/></clipPath>
+<rect width="1200" height="76" rx="20" fill="#d7ff3f"/>
+<g clip-path="url(#m)">
+  <g font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-weight="800" font-size="24" fill="#0b0b0c" letter-spacing="1">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1660 0" dur="32s" repeatCount="indefinite"/>
+    <text x="0" y="48" textLength="1660" lengthAdjust="spacing">PRODUCT ENGINEER ✦ AI-POWERED PRODUCTS ✦ THOUGHTFUL UX ✦ END-TO-END OWNERSHIP ✦ OPEN SOURCE ✦ </text>
+    <text x="1660" y="48" textLength="1660" lengthAdjust="spacing">PRODUCT ENGINEER ✦ AI-POWERED PRODUCTS ✦ THOUGHTFUL UX ✦ END-TO-END OWNERSHIP ✦ OPEN SOURCE ✦ </text>
+  </g>
+</g></svg>

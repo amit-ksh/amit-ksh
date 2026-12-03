@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img">
+<rect width="1200" height="470" rx="20" fill="#0b0b0c"/>
+
+<defs><filter id="b2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter><clipPath id="c2"><rect width="1200" height="470" rx="20"/></clipPath></defs>
+<g clip-path="url(#c2)"><circle cx="1000" cy="420" r="150" fill="#d7ff3f" opacity="0.35" filter="url(#b2)">
+  <animateTransform attributeName="transform" type="translate" values="0 0;-160 -60;-300 20;0 0" dur="14s" repeatCount="indefinite"/></circle></g>
+<text x="48" y="52" font-family="'SF Mono', SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2.4" fill="#8b8b85">HAVE AN IDEA THAT NEEDS TO BECOME A PRODUCT?</text>
+<text x="44" y="230" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-style="italic" font-size="150" fill="#f2efe9" textLength="860" lengthAdjust="spacingAndGlyphs" opacity="0">Let’s build<animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 50" to="0 0" begin="0.2s" dur="1s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></text>
+<text x="48" y="390" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" font-weight="800" font-size="150" fill="none" stroke="#f2efe9" stroke-width="2" textLength="1010" lengthAdjust="spacingAndGlyphs" opacity="0">SOMETHING.<animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 50" to="0 0" begin="0.5s" dur="1s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></text>
+<text x="48" y="440" font-family="'SF Mono', SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20" letter-spacing="1" fill="#d7ff3f">amit-ksh.vercel.app  ↗</text>
+<line x1="48" y1="452" x2="364" y2="452" stroke="#d7ff3f" stroke-width="2" stroke-dasharray="316" stroke-dashoffset="316"><animate attributeName="stroke-dashoffset" from="316" to="0" begin="1.0s" dur="1.2s" fill="freeze"/></line>
+<text x="1152" y="440" text-anchor="end" font-family="'SF Mono', SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="2.4" fill="#8b8b85">© 2026 AMIT SHARMA</text>
+
+</svg>
