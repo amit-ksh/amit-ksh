@@ -75,10 +75,10 @@ function stamp(p, s, x, y, k) { for (let j = 0; j < s.h; j++) for (let i = 0; i 
 
 // January to December. The widest trees are kept for the end of the year.
 const KIND = ["cherry", "pine", "sunflower", "cactus", "pine", "cherry", "sunflower", "cactus", "pine", "cherry", "maple", "oak"];
-const K = 2, W = 900, H = 480, PATH_Y = 162, BED_Y = 128;
+const K = 2, W = 900, H = 416, PATH_Y = 139, BED_Y = 108;
 const GRASS = [0x4f9349, 0x5ba14c, 0x68ae52, 0x79bd5c], PATH = [0xb98a5a, 0xcda06c, 0xdcb57f, 0xeaca98];
 function ground(w, h) {
-  const p = new P.Px(w, h), depth = (x, y) => 12 - Math.abs(y - PATH_Y) + (P.blobs(x, y, 7, 11) - 0.5) * 8;
+  const p = new P.Px(w, h), depth = (x, y) => 10 - Math.abs(y - PATH_Y) + (P.blobs(x, y, 7, 11) - 0.5) * 6;
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const n = P.blobs(x, y, 13, 1) * 0.7 + P.blobs(x, y, 5, 2) * 0.3, d = depth(x, y), t = P.blobs(x, y, 6, 5);
     let c = GRASS[n > 0.66 ? 3 : n > 0.5 ? 2 : n > 0.3 ? 1 : 0];
@@ -102,9 +102,9 @@ function scene(s) {
     stamp(p, P.plant(kind, 4000 + month * 97, days, 0), (x - P.PLANT.x) * K, (BED_Y - P.PLANT.y) * K, K);
     const name = MONTHS[month]; outlined(p, name, Math.round(x * K - width(name, 1) / 2), (BED_Y + 9) * K, 1, CREAM, 2);
   });
-  outlined(p, "Amit Sharma", Math.round((W - width("Amit Sharma", 3)) / 2), 40, 3, CREAM, 4);
+  outlined(p, "Amit Sharma", Math.round((W - width("Amit Sharma", 3)) / 2), 34, 3, CREAM, 4);
   // The numbers, on paper.
-  const top = 364, cells = [[s.prs, "pull requests"], [s.commits, "commits"], [s.current, "day streak"], [s.longest, "best streak"]];
+  const top = 306, cells = [[s.prs, "pull requests"], [s.commits, "commits"], [s.current, "day streak"], [s.longest, "best streak"]];
   p.rect(20, top, W - 40, 100, INK).rect(26, top + 6, W - 52, 88, CREAM);
   cells.forEach(([n, label], i) => {
     const mid = 26 + ((W - 52) / 4) * (i + 0.5), v = Number(n).toLocaleString("en-US");
